@@ -2,7 +2,7 @@
 
 A cleaner look for GTA VI's own weapon wheel, in two styles you can choose between.
 
-**Ring (default):**
+**Ring (default), inspired by the GTA V wheel:**
 
 ![Ring style](screenshots/neon-weapon-wheel-1-weapon-selected.png)
 
@@ -16,7 +16,7 @@ A cleaner look for GTA VI's own weapon wheel, in two styles you can choose betwe
 - **Empty slots:** a thin cross.
 - Both wheels get the ring: the weapon wheel on foot and the trunk wheel.
 
-**Cards, inspired by the GTA V wheel:**
+**Cards, GTA VI's default layout improved:**
 
 ![Cards style](screenshots/neon-weapon-wheel-4-cards.png)
 
@@ -82,7 +82,7 @@ You need Visual Studio Build Tools (C++) and the VISE SDK. Run `build.cmd` in `s
 
 Um visual mais limpo para a roda de armas do próprio GTA VI, em dois estilos à sua escolha.
 
-**Anel (padrão):**
+**Anel (padrão), inspirado na roda do GTA V:**
 
 ![Estilo anel](screenshots/neon-weapon-wheel-1-weapon-selected.png)
 
@@ -96,7 +96,7 @@ Um visual mais limpo para a roda de armas do próprio GTA VI, em dois estilos à
 - **Espaços vazios:** uma cruz fina.
 - As duas rodas ficam em anel: a de armas a pé e a do porta-malas.
 
-**Cards, inspirado na roda do GTA V:**
+**Cards, o layout padrão do GTA VI melhorado:**
 
 ![Estilo cards](screenshots/neon-weapon-wheel-4-cards.png)
 
